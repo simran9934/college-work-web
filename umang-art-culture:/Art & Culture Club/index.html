@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UMANG 26 | Art & Culture Club</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <h1 class="logo">UMANG 26</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#events">Events</a>
+      <!-- <a href="#schedule">Schedule</a> -->
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+<!-- LOGOS BELOW NAVBAR -->
+<div class="corner-logos">
+  <img src="assets/images/college-logo.png" alt="College Logo" class="corner-logo left">
+  <img src="assets/images/club-logo.png" alt="Cultural Club Logo" class="corner-logo right">
+</div>
+
+  <!-- HERO -->
+  <section class="hero">
+    
+    <h1 class="fest-title">SARANG 4.0</h1>
+    <h2>A Celebration of Art, Culture & Creativity</h2>
+    <p>Where talent performs and culture speaks.</p>
+    <div class="hero-buttons">
+      <a href="#register"><button class="btn primary">Register Now</button></a>
+      <a href="#events"><button class="btn outline">Explore Events</button></a>
+    </div>
+  </section>
+
+  <div class="countdown" data-aos="zoom-in">
+  <div><span id="days">00</span><br>Days</div>
+  <div><span id="hours">00</span><br>Hours</div>
+  <div><span id="minutes">00</span><br>Minutes</div>
+</div>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About UMANG</h2>
+    <p>
+      UMANG 2K26 is the official Art & Culture Festival of our college.
+      It celebrates dance, music, drama, art, and creativity by providing
+      a platform where students express their talent and passion.
+    </p>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="section">
+    <h2>Events</h2>
+
+    <h3>🎤 Individual Performances</h3>
+    <div class="cards">
+      <div class="card"> Solo Dance</div>
+      <div class="card"> Solo Singing</div>
+      <div class="card"> Open Mic</div>
+      <div class="card"> Painting</div>
+      <div class="card"> Essay Writing</div>
+      <div class="card"> Story Writing</div>
+      <div class="card"> Quiz Competition</div>
+      <div class="card"> RAMP WALK</div>
+      <div class="card"> MUSIC INSTRUMENT PLAY</div>
+      <div class="card"> CANVAS PAINTING/SKETCH PAINTING</div>
+    </div>
+
+  </br>
+    <h3>💃 Team Performances</h3>
+
+    <div class="cards">
+      <div class="card"> GROUP/DUO DANCE</div>
+      <div class="card"> DRAMA</div>
+      <div class="card"> DUMB CHARADE</div>
+      <div class="card"> CRAFT</div>
+      <div class="card"> GROUP/DUO SINGING</div>
+      <div class="card">  RANGOLI</div>
+    </div>
+  </section>
+  <section id="gallery" class="section">
+  <h2 data-aos="fade-up">Gallery</h2>
+  <p data-aos="fade-up">Moments that defined UMANG</p>
+
+  <div class="gallery-grid">
+    <img src="assets/images/3.jpeg" data-aos="zoom-in">
+    <img src="assets/images/5.jpeg" data-aos="zoom-in">
+    <img src="assets/images/14.jpeg" data-aos="zoom-in">
+    <img src="assets/images/15.jpeg" data-aos="zoom-in">
+    <!-- <img src="assets/images/g5.jpg" data-aos="zoom-in">
+    <img src="assets/images/g6.jpg" data-aos="zoom-in">
+    <img src="assets/images/g6.jpg" data-aos="zoom-in">
+    <img src="assets/images/g6.jpg" data-aos="zoom-in"> -->
+  </div>
+
+  <!-- <div class="gallery-grid">
+  <img src="assets/images/g1.jpg" onclick="openLightbox(this.src)">
+  <img src="assets/images/g2.jpg" onclick="openLightbox(this.src)">
+  <img src="assets/images/g3.jpg" onclick="openLightbox(this.src)">
+</div> -->
+
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+</section>
+
+<!-- <section id="schedule" class="section dark">
+  <h2 data-aos="fade-up">Event Schedule</h2>
+
+  <div class="timeline">
+    <div class="time-card" data-aos="fade-right">
+      <span>10 Feb</span>
+      <p>🎤 Singing & Poetry</p>
+    </div>
+
+    <div class="time-card" data-aos="fade-left">
+      <span>11 Feb</span>
+      <p>💃 Dance Competitions</p>
+    </div>
+
+    <div class="time-card" data-aos="fade-right">
+      <span>12 Feb</span>
+      <p>🎭 Drama & Nukkad Natak</p>
+    </div>
+
+    <div class="time-card" data-aos="fade-left">
+      <span>13 Feb</span>
+      <p>🏆 Grand Finale & Awards</p>
+    </div>
+  </div>
+</section> -->
+
+<!-- <section id="register" class="section">
+  <h2 data-aos="fade-up">Event Registration</h2>
+
+  <form class="register-form" data-aos="zoom-in">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="text" placeholder="College Name" required>
+
+    <select required>
+      <option value="">Select Event</option>
+      <option>Solo Dance</option>
+      <option>Solo Singing</option>
+      <option>Group Dance</option>
+      <option>Drama</option>
+    </select>
+
+    <button type="submit" class="btn primary">Submit Registration</button>
+  </form>
+</section> -->
+
+<section id="register" class="section">
+  <h2 data-aos="fade-up">Event Registration</h2>
+
+  <p data-aos="fade-up">
+    Click below to register for SARANG 4.0 events
+  </p>
+
+  <a href="https://forms.gle/rpQuzYcvcK93jk6V8" target="_blank">
+    <button class="btn primary">Register via Google Form</button>
+  </a>
+</section>
+
+<section id="team" class="section">
+  <h2 data-aos="fade-up">Our Faculty Coordinator</h2>
+
+  <!-- 🔥 WRAPPER FOR HORIZONTAL CARDS -->
+  <div class="cards">
+
+    <div class="card team-card" data-aos="zoom-in">
+      <img src="assets/team/c.jpeg" alt="Prof.Sachin Maheshwar" class="team-photo">
+      <h3>Prof.Sachin Maheshwar</h3>
+      <!-- <p>Secretary</p> -->
+    </div>
+
+    <div class="card team-card" data-aos="zoom-in">
+      <img src="assets/team/a.jpeg" alt="Prof.Sachin Kumar" class="team-photo">
+      <h3>Prof.Sachin Kumar</h3>
+      <!-- <p>Secretary</p> -->
+    </div>
+
+    <div class="card team-card" data-aos="zoom-in">
+      <img src="assets/team/b.jpeg" alt="Prof.Amarjeet Kumar" class="team-photo">
+      <h3>Prof.Amarjeet Kumar</h3>
+      <!-- <p>Secretary</p> -->
+    </div>
+
+    <div class="card team-card" data-aos="zoom-in">
+      <img src="assets/team/d.jpeg" alt="Prof.Ramya Soni" class="team-photo">
+      <h3>Prof.Ramya Soni</h3>
+      <!-- <p>Secretary</p> -->
+    </div>
+    </div>
+  </br>
+  
+  <h2 data-aos="fade-up">Our Student Team </h2>
+<div class="cards">
+  <div class="card team-card" data-aos="zoom-in">
+      <img src="assets/team/e.jpeg" alt="Akshay Kumar" class="team-photo">
+      <h3>Akshay Kumar</h3>
+      <p>Secretary</p>
+    </div>
+
+    <div class="card team-card" data-aos="zoom-in">
+      <img src="assets/team/f.jpeg" alt="Vaishali Kumari" class="team-photo">
+      <h3>Vaishali Kumari</h3>
+      <p>Secretary</p>
+    </div>
+
+    <div class="card team-card" data-aos="zoom-in">
+      <img src="assets/team/g.jpeg" alt="Priyanjan Raj" class="team-photo">
+      <h3>Priyanjan Raj</h3>
+      <p>Duputy-Secretary</p>
+    </div>
+
+    <div class="card team-card" data-aos="zoom-in">
+      <img src="assets/team/h.jpeg" alt="Mehak Kumari" class="team-photo">
+      <h3>Mehak Kumari</h3>
+      <p>Duputy-Secretary</p>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- <section class="section dark">
+  <h2>Download Brochure</h2>
+
+  <a href="assets/brochure/UMANG_2K25_Brochure.pdf" download>
+    <button class="btn primary">📄 Download UMANG Brochure</button>
+  </a>
+</section> -->
+
+
+<!-- <section id="winners" class="section">
+  <h2 data-aos="fade-up">🏆 Winners – UMANG 2K25</h2>
+
+  <div class="cards">
+    <div class="card" data-aos="zoom-in">
+      💃 <h3>Solo Dance</h3>
+      <p>1st: Anjali Singh</p>
+      <p>2nd: Pooja Kumari</p>
+    </div>
+
+    <div class="card" data-aos="zoom-in">
+      🎤 <h3>Solo Singing</h3>
+      <p>1st: Rahul Kumar</p>
+      <p>2nd: Aman Verma</p>
+    </div>
+
+    <div class="card" data-aos="zoom-in">
+      🎭 <h3>Drama</h3>
+      <p>Winner: Team Rangmanch</p>
+    </div>
+  </div>
+</section> -->
+
+
+<!-- <nav class="navbar">
+  <h1 class="logo">UMANG 2K25</h1>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="team.html">Team</a>
+    <a href="winners.html">Winners</a>
+  </div>
+</nav> -->
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <title>Events | UMANG 2K25</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> -->
+
+<!-- Navbar paste karo -->
+
+<!-- <section class="section">
+  <h2>🎭 Art & Culture Events</h2>
+
+  <div class="cards">
+    <div class="card">💃 Solo Dance</div>
+    <div class="card">🎤 Solo Singing</div>
+    <div class="card">🎭 Drama</div>
+    <div class="card">🎨 Painting</div>
+    <div class="card">🎸 Band Performance</div>
+  </div>
+</section> -->
+
+</body>
+</html>
+
+
+
+  <!-- AWARDS -->
+  <section class="section dark">
+    <h2>Awards & Certificates</h2>
+    <p>🏆 Stage Glory Awards for winners</p>
+    <p>📜 Certificate of Participation for all participants</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>📍 Government Engineering College Aurangabad</p>
+    <p> Instagram: @gecabad_art_culture_club</p>
+    <p>📱 Phone: 7488701288 (Akshay Kumar)</p>
+  </section>
+
+ <footer>
+  <p>“Art is not what you see, it’s what you make others feel.”</p>
+  <p>© 2026 UMANG Art & Culture Club</p>
+
+  <div class="developer">
+    <img src="assets/team/anjit.jpeg" alt="Anjit Kumar" class="developer-photo">
+    <p>Developed by <span>ANJIT_CSE_2K22</span></p>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000, once: true });
+</script>
+
+</body>
+</html>
